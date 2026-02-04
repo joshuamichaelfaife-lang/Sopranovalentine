@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A cinematic Valentine's Day question with a choice between two realities">
+    <title>Will You Be My Valentine?</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="valentine.css">
+</head>
+
+<body>
+
+    <!-- ============================================
+         PAGE 1 - THE QUESTION
+         ============================================ -->
+    <div id="page1" class="page active">
+        <!-- Background Image: Opening page background -->
+        <img src="hello world its josh/openingpage.jpeg" alt="" class="background-image" aria-hidden="true">
+
+        <div class="content-wrapper">
+            <div class="question-section">
+                <p class="intro-text">In this life, there are choices</p>
+
+                <h1 class="main-question">Roshu, will you be my Valentine?</h1>
+
+                <p class="subtext">
+                    Some decisions define everything that comes after. This is one of them, sweetheart.
+                </p>
+            </div>
+
+            <!-- Preview Tiles: Two Realities -->
+            <div class="preview-tiles">
+                <div class="tile tile-without">
+                    <img src="hello world its josh/wihtoutu.jpeg" alt="Life without you">
+                    <p class="tile-label">Without You</p>
+                </div>
+                <div class="tile tile-with">
+                    <img src="hello world its josh/withu.jpeg" alt="Life with you">
+                    <p class="tile-label">With You</p>
+                </div>
+            </div>
+
+            <div class="button-container">
+                <button id="btnYes" class="btn btn-yes" aria-label="Accept Valentine's invitation">
+                    Yes
+                </button>
+                <button id="btnNo" class="btn btn-no" aria-label="Decline Valentine's invitation">
+                    No
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============================================
+         PAGE 2 - THE REVEAL
+         ============================================ -->
+    <div id="page2" class="page hidden">
+        <!-- Background Image: Rosh and Josh -->
+        <img src="hello world its josh/rosh and josh.jpg" alt="" class="background-image" aria-hidden="true">
+
+        <div class="content-wrapper">
+            <div class="reveal-section">
+                <h1 class="reveal-title">You Made the Right Choice</h1>
+
+                <div class="heart-icon" aria-hidden="true">♥</div>
+
+                <p class="reveal-message">
+                    Welcome to the life we build together
+                </p>
+
+                <p class="reveal-subtext">
+                    In the end, it's not about the big gestures or the grand moments.
+                    It's about knowing that when everything else fades away,
+                    you're the one I choose. Every single time.
+                </p>
+
+                <p class="reveal-subtext"
+                    style="margin-top: 2rem; color: var(--color-page2-accent); font-style: normal; font-weight: 600;">
+                    Happy Valentine's Day, my Roshu.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="valentine.js"></script>
+</body>
+
+</html>
